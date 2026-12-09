@@ -996,7 +996,7 @@
               </auc:UserDefinedField>
               <auc:UserDefinedField>
                 <auc:FieldName>Outdoor Air Type Is Not Applicable</auc:FieldName>
-                <auc:FieldValue>false</auc:FieldValue>
+                <auc:FieldValue>true</auc:FieldValue>
               </auc:UserDefinedField>
               <auc:UserDefinedField>
                 <auc:FieldName>Packaged Terminal Equipment Type Is Not Applicable</auc:FieldName>

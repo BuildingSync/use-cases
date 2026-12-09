@@ -4,6 +4,7 @@ exclude: |
     ^examples|
     ^.bundle|
     ^archive|
+    ^AuditTemplate/.*\.xml$|
     .csv$
   )
 repos:
