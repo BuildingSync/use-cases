@@ -710,10 +710,10 @@
                   <auc:ReferenceCase IDref="Scenario-Benchmark"/>
                   <auc:AnnualSavingsSiteEnergy>39070.530000</auc:AnnualSavingsSiteEnergy>
                   <auc:AnnualSavingsCost>995</auc:AnnualSavingsCost>
-                  <auc:ENERGYSTARScore>89.000000</auc:ENERGYSTARScore>
                   <auc:AnnualSavingsAverageGHGEmissions>500.000000</auc:AnnualSavingsAverageGHGEmissions>
                   <auc:AnnualSavingsMarginalGHGEmissions>300.000000</auc:AnnualSavingsMarginalGHGEmissions>
                   <auc:AnnualSavingsGHGEmissionIntensity>0.2886497</auc:AnnualSavingsGHGEmissionIntensity>
+                  <auc:ENERGYSTARScore>89.000000</auc:ENERGYSTARScore>
                 </auc:Target>
               </auc:ScenarioType>
               <auc:AllResourceTotals>
